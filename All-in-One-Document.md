@@ -1,1 +1,0 @@
-1. [Follow Button document](https://github.com/feedgit/FTiOS/wiki/Follow-Buttons-Document)
