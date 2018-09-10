@@ -8,6 +8,7 @@ _Require Authenticated_: **NO**
 
 _Allowed Params_:
 * **page**: Use for pagination (/api/v1/f/?page=2)
+* **per_page**: Use for changing number of objects per load (/api/v1/f/?per_page=3)
 * **user__username**: Filter by Username (/api/v1/f/?user__username=duongnuhabang)
 
 _Description_: Get all feeds which posted by everyone
