@@ -10,7 +10,7 @@ _Allowed Params_:
 * **page**: Use for pagination (/api/v1/f/?page=2)
 * **user__username**: Filter by Username (/api/v1/f/?user__username=duongnuhabang)
 
-Description: Get all feeds which posted by everyone
+_Description_: Get all feeds which posted by everyone
 
 ***
 
