@@ -1,0 +1,18 @@
+Feed is news which composed (posted) by users. It could be a `Photo set, Video set, Article, ...`
+
+## 1. GET All Feed list
+
+_URL API_: **GET `/api/v1/f/`**
+
+_Require Authenticated_: **NO**
+
+_Allowed Params_:
+* **page**: Use for pagination (/api/v1/f/?page=2)
+* **user__username**: Filter by Username (/api/v1/f/?user__username=duongnuhabang)
+
+Description: Get all feeds which posted by everyone
+
+***
+
+
+## 2. GET Feed Detail
