@@ -1,6 +1,6 @@
-Avatar could be **PHOTO** or **VIDEO**, have primary key is `ID`.
+User Avatar could be **PHOTO** or **VIDEO**, have primary key is `ID`.
 
-Global Avatar have JSON like this:
+Global user Avatar have JSON like this:
 
 
 `"avatar": {
