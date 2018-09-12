@@ -25,13 +25,11 @@ _Require Authenticated_: **NO**
 _API JSON_:
 
 1. `feed_type`: Feed display type.
-`FEEDTYPE_CHOICES = (
-    (0, 'Text Only'),
-    (1, 'Photo Only'),
-    (2, 'Video Only'),
-    (3, 'Article Upload'),
-    (4, 'Share a feed'),
-)`
+* 0: 'Text Only'
+* 1: 'Photo Only'
+* 2: 'Video Only'
+* 3: 'Article Upload'
+* 4: 'Share a feed'
 
 2. `user {}` : **DEFAULT JSON** which display user who posting feed (better if create a GLOBAL VIEW because it will be reused in the other views)
 
