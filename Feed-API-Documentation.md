@@ -34,7 +34,7 @@ _API JSON_:
 
 5. `feedcontent`: All things which belongs to feed (photos, videos, ..). For object Block in feedcontent array:
 
-##### `feed_type`: Feed display type.
+##### `display_type`: Feed display type.
 * 0: 'Text Only'
 * 1: 'Photo Only'
 * 2: 'Video Only'
