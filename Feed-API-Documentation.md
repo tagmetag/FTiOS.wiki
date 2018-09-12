@@ -17,3 +17,13 @@ _Description_: Get all feeds which posted by everyone
 
 
 ## 2. GET Feed Detail
+
+_URL API_: **GET `/api/v1/f/${_feedID}/`** (Ex: /api/v1/f/28/)
+
+_Require Authenticated_: **NO**
+
+_API JSON_:
+
+1. `user {}` : **DEFAULT JSON** which display user who posting feed (better if create a GLOBAL VIEW because it will be reused in the other views)
+
+2. `editable`: Define whether user could edit feed or not.
