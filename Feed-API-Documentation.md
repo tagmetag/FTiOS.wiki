@@ -24,29 +24,30 @@ _Require Authenticated_: **NO**
 
 _API JSON_:
 
-1. `feed_type`: Feed display type.
+1. `user {}` : **DEFAULT JSON** which display user who posting feed (better if create a GLOBAL VIEW because it will be reused in the other views)
+
+2. `editable`: Define whether user could edit feed or not.
+
+3. `request_reacted`: Define request user's reaction. View **Reaction API Documentation**.
+
+4. `date`: Time to post feed.
+
+5. `feedcontent`: All things which belongs to feed (photos, videos, ..). For object Block in feedcontent array:
+
+##### `feed_type`: Feed display type.
 * 0: 'Text Only'
 * 1: 'Photo Only'
 * 2: 'Video Only'
 * 3: 'Article Upload'
 * 4: 'Share a feed'
 
-2. `user {}` : **DEFAULT JSON** which display user who posting feed (better if create a GLOBAL VIEW because it will be reused in the other views)
-
-3. `editable`: Define whether user could edit feed or not.
-
-4. `request_reacted`: Define request user's reaction. View **Reaction API Documentation**.
-
-5. `date`: Time to post feed.
-
-6. `feedcontent`: All things which belongs to feed (photos, videos, ..). For object Block in feedcontent array:
-
+##### `data`: Feed display data.
 * `type`: Photo or Video block
 * `order_num`: Order Number of block
 * `data`: Data of block (`file` is URL, `annotations` is all Annotations Tags (view **Annotations Tags API Documentation**)
 
-7. `text`: Feed text (HTML).
+6. `text`: Feed text (HTML).
 
-8. `reactions`: Feed reactions.
+7. `reactions`: Feed reactions.
 
-9. `comments`: Comment
+8. `comments`: Comment
