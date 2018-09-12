@@ -27,3 +27,14 @@ _API JSON_:
 1. `user {}` : **DEFAULT JSON** which display user who posting feed (better if create a GLOBAL VIEW because it will be reused in the other views)
 
 2. `editable`: Define whether user could edit feed or not.
+
+3. `request_reacted`: Define request user's reaction. View **Reaction API Documentation**.
+
+4. `date`: Time to post feed.
+
+4. `feedcontent`: All things which belongs to feed (photos, videos, ..). For object Block in feedcontent array:
+
+* `type`: Photo or Video block
+* `type`: Photo or Video block
+
+5. `content`: Feed text.
