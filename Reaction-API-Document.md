@@ -21,3 +21,13 @@ Some Icons with react types
 
 `request_reacted = [key]`
 (Ex: `request_reacted = 'LOVE'`)
+
+## Reaction API Document
+
+### Send a react to server
+
+**POST `/react/`**
+
+Demo Data transmit: { content_type: {ct_name}, object_id: {ct_id}, react_type: {react_type} }
+
+_Example_: If you want to react LOVE with video 44, transmit: `{ content_type: 'video', object_id: 6, react_type: 'LOVE' }`
