@@ -17,4 +17,5 @@ Response: `{ 'message': 'Avatar successfully uploaded' }`
 ## Remove current Avatar from Profile
 
 POST `/api/v1/users/account/remove_avatar/`
+
 Response: `{ 'message': 'Avatar successfully removed' }`
