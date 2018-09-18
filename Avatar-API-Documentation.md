@@ -8,7 +8,7 @@ User Avatar could be **PHOTO** or **VIDEO**, have primary key is `ID`.
 
 POST `/api/v1/users/account/upload_avatar/`
 
-Demo JSON: { 'file': <FILE VIDEO or IMAGE> }
+Demo JSON: `{ 'file': <FILE VIDEO or IMAGE> }`
 
 Required: Photo is **SQUARE**, <= 10MB
 
