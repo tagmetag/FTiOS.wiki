@@ -11,3 +11,10 @@ POST `/api/v1/users/account/upload_avatar/`
 Demo JSON: { 'file': <FILE VIDEO or IMAGE> }
 
 Required: Photo is **SQUARE**, <= 10MB
+
+Response: `{ 'message': 'Avatar successfully uploaded' }`
+
+## Remove current Avatar from Profile
+
+POST `/api/v1/users/account/remove_avatar/`
+Response: `{ 'message': 'Avatar successfully removed' }`
