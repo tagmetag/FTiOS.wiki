@@ -12,7 +12,7 @@ Demo JSON: `{ 'file': <FILE VIDEO or IMAGE> }`
 
 Required: Photo is **SQUARE**, <= 10MB
 
-Response: `{ 'message': 'Avatar successfully uploaded' }`
+Response: `{ 'avatar': {NEW URL to Replace} }`
 
 ## Remove current Avatar from Profile
 
