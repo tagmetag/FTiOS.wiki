@@ -16,8 +16,8 @@ Trong đó:
 
 3. Case `followed_by_viewer == False` (người bạn đang xem không follow bạn). Hiển thị theo `follows_viewer` như sau:
 
-* `follows_viewer = False` (bạn không follow người bạn đang xem): Hiển thị `Follow`. Bấm vào sẽ Follow
-
 * `follows_viewer = True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
 
 * `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
+
+* **ELSE** `follows_viewer = False` (bạn không follow người bạn đang xem): Hiển thị `Follow`. Bấm vào sẽ Follow
