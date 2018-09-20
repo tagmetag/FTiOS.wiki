@@ -21,3 +21,17 @@ Trong đó:
 * if `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
 
 * else Hiển thị `Follow`. Bấm vào sẽ Follow
+
+## API Documentation:
+
+### Follow
+
+POST `/api/v1/users/${username}/follow/`
+
+### Secret Follow
+
+POST `/api/v1/users/${username}/secret_follow/`
+
+### UnFollow
+
+POST `/api/v1/users/${username}/unfollow/`
