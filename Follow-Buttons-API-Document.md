@@ -14,13 +14,13 @@ Trong đó:
 
 **IF** Case `followed_by_viewer == 'requesting'` (người bạn đang xem đang gửi yêu cầu follow bạn): Hiển thị nút `Accept Request`. Nếu đè vô thì bung lên hộp thoại `Reject request`.
 
-**ELSE** Hiển thị theo `follows_viewer` như sau:
+**ELSE** Hiển thị theo `follows_viewer` theo `SWITCH CASE` như sau:
 
-* if `follows_viewer = True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
+* case `True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
 
-* if `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
+* case `'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
 
-* else Hiển thị `Follow`. Bấm vào sẽ Follow
+* default Hiển thị `Follow`. Bấm vào sẽ Follow
 
 ## API Documentation:
 
