@@ -10,14 +10,14 @@ Trong đó:
 
 ## Có các case sau:
 
-1. Case **`followed_by_viewer = True` và `follows_viewer = False`** (người bạn đang xem đang follow bạn và bạn chưa follow họ), thì hiển thị nút `Follow Back`, bấm vào sẽ Follow.
+**IF** Case **`followed_by_viewer = True` và `follows_viewer = False`** (người bạn đang xem đang follow bạn và bạn chưa follow họ), thì hiển thị nút `Follow Back`, bấm vào sẽ Follow.
 
-2. Case `followed_by_viewer == 'requesting'` (người bạn đang xem đang gửi yêu cầu follow bạn): Hiển thị nút `Accept Request`. Nếu đè vô thì bung lên hộp thoại `Reject request`.
+**IF** Case `followed_by_viewer == 'requesting'` (người bạn đang xem đang gửi yêu cầu follow bạn): Hiển thị nút `Accept Request`. Nếu đè vô thì bung lên hộp thoại `Reject request`.
 
-3. Case `followed_by_viewer == False` (người bạn đang xem không follow bạn). Hiển thị theo `follows_viewer` như sau:
+**ELSE** Case `followed_by_viewer == False` (người bạn đang xem không follow bạn). Hiển thị theo `follows_viewer` như sau:
 
-* `follows_viewer = True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
+* if `follows_viewer = True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
 
-* `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
+* if `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfelsew
 
-* **ELSE** `follows_viewer = False` (bạn không follow người bạn đang xem): Hiển thị `Follow`. Bấm vào sẽ Follow
+* else `follows_viewer = False` (bạn không follow người bạn đang xem): Hiển thị `Follow`. Bấm vào sẽ Follow
