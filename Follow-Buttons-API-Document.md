@@ -18,6 +18,6 @@ Trong đó:
 
 * if `follows_viewer = True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
 
-* if `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfelsew
+* if `follows_viewer = 'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
 
 * else Hiển thị `Follow`. Bấm vào sẽ Follow
