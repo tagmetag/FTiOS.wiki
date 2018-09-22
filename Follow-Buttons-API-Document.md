@@ -10,13 +10,13 @@ Trong đó:
 
 ## Có các case sau:
 
-**IF** Case **`followed_by_viewer = True` và `follows_viewer = False`** (người bạn đang xem đang follow bạn và bạn chưa follow họ), thì hiển thị nút `Follow Back`, bấm vào sẽ Follow.
+**IF** Case **`followed_by_viewer = 0` và `follows_viewer = 2`** (người bạn đang xem đang follow bạn và bạn chưa follow họ), thì hiển thị nút `Follow Back`, bấm vào sẽ Follow.
 
 **ELSE** Hiển thị theo `follows_viewer` theo `SWITCH CASE` như sau:
 
-* case `True` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
+* case `0` (bạn đang follow người bạn đang xem): Hiển thị `Following`. Bấm vào sẽ Unfollow
 
-* case `'secret_following'` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
+* case `1` (bạn đang **secret follow** người bạn đang xem): Hiển thị `Secret Following`. Bấm vào sẽ Unfollow
 
 * default Hiển thị `Follow`. Bấm vào sẽ Follow
 
