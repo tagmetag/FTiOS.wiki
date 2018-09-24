@@ -20,3 +20,4 @@ POST `/media/video/upload/`
 
 #### DEMO data POST use FormData and VALIDATIONS:
 * `file: <Video File>` (Multi = False - **required** - allowed_extensions=['mp4, avi, wmv', 'mpeg', '3gp', '3gp2', 'flv'])
+* `title` (Text, not Blank)
