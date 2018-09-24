@@ -7,7 +7,7 @@ _URL API_: **GET `/api/v1/f/`**
 _Require Authenticated_: **NO**
 
 _Allowed Params_:
-* **page**: Use for pagination (/api/v1/f/?page=2)
+* **cursor**: Use for pagination (/api/v1/f/?cursor=cD0yMDE4LTA5LTIyKzEyJTNBNTYlM0EyOC41NDY1NDglMkIwMCUzQTAw)
 * **per_page**: Use for changing number of objects per load (/api/v1/f/?per_page=3)
 * **user__username**: Filter by Username (/api/v1/f/?user__username=duongnuhabang)
 
@@ -22,7 +22,7 @@ _URL API_: **GET `/api/v1/f/${_feedID}/`** (Ex: /api/v1/f/28/)
 
 _Require Authenticated_: **NO**
 
-_API JSON_:
+_Response results_:
 
 1. `user {}` : **DEFAULT JSON** which display user who posting feed (better if create a GLOBAL VIEW because it will be reused in the other views)
 
