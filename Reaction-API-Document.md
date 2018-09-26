@@ -14,6 +14,8 @@ _Display style_: When holding in button LOVE **2 seconds**, a list of all reacti
 
 Some Icons with react types
 
+https://drive.google.com/drive/u/0/folders/1qRboD3EvOy5voWpiabZvCPR1teYNFoUM
+
 
 ## `request_reacted`
 
