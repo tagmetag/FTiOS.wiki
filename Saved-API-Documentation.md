@@ -30,4 +30,4 @@ _Example_: If you save feed with ID = 98, POST `/api/v1/saved/feed/98/`
 
 ### Remove a Saved
 
-**DELETE `/api/v1/saved/<ct_name>/<ct_id>/`**
+**POST `/api/v1/saved/<ct_name>/<ct_id>/unsave/`**
