@@ -6,7 +6,7 @@
 
 Global API URL: `localhost:3000/api/`
 
-## Fetch User Directory
+# USER DIRECTORY API DOCUMENTATION
 
 Directory **is not relevant with User Followers**. In order to fetch User Directory, use:
 
@@ -14,7 +14,7 @@ Directory **is not relevant with User Followers**. In order to fetch User Direct
 
 Response:
 
-## Chat with another user
+# MESSAGE API DOCUMENTATION
 
 `POST /chat/`
 
