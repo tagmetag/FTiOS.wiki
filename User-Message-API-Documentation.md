@@ -1,8 +1,8 @@
 ## User Message config:
 
-* `THREAD`: User conversations
+* `THREAD`: User conversations. A conversation can **have at least two and can have more than two**.
 * `MESSAGE`: User messages
-* `THREADPERSON`: User who joined Thread
+* `THREADPERSON`: User who participated Thread
 
 Global API URL: `localhost:3000/api/`
 
