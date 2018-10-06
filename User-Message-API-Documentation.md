@@ -26,7 +26,7 @@ If request user send the first message to **that user**, use Param `to_user_id` 
 
 Params: `{content: <TEXT_CONTENT>, to_user_id: <USER_ID>}`
 
-Then response, you will gain the `New Thread ID`, which use for the second below option: Send into an existed Thread
+Then response, you will gain the `response.data.results.id`, which use for the second below option: Send into an existed Thread
 
 ### Send into an existed Thread (not the first message):
 
