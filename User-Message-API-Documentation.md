@@ -38,9 +38,11 @@ Sample Request: `{content: <TEXT_CONTENT>, thread_id: <USER_ID>}`
 
 ## Edit Message
 
-`PUT /message/<ID>/edit/`
+`PATCH /message/<ID>/edit/`
 
-Sample Request: 
+Request: {content: <TEXT_CONTENT>}
+
+Response: <Message Object>
 
 ## Delete a Message
 
