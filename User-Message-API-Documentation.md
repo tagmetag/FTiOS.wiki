@@ -6,15 +6,23 @@
 
 Global API URL: `localhost:3000/api/`
 
-# USER DIRECTORY API DOCUMENTATION
+# Directory API
 
 Directory **is not relevant with User Followers**. In order to fetch User Directory, use:
 
 `POST /my-message-threads/`
 
-Response:
+# Thread API
 
-# MESSAGE API DOCUMENTATION
+## Fetch Thread detail
+
+When fetching detail of a Thread, you will gain Thread information, Thread participants, 5 lasted Thread messages.
+
+`GET /thread/:thread_id/`
+
+Response: 
+
+# Message API
 
 `POST /chat/`
 
