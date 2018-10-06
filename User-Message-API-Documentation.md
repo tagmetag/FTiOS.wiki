@@ -40,7 +40,7 @@ Sample Request: `{content: <TEXT_CONTENT>, thread_id: <USER_ID>}`
 
 `PATCH /message/<ID>/edit/`
 
-Request: {content: <TEXT_CONTENT>}
+Request: `{content: <TEXT_CONTENT>}`
 
 Response: <Message Object>
 
