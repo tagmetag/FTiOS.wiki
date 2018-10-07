@@ -1,7 +1,7 @@
 ## Username String
 
 Text Bold
-![](https://imgur.com/LVctVXs)
+![](https://i.imgur.com/LVctVXs.png)
 
 ## Extra Information
 
