@@ -51,3 +51,5 @@ _Response results_:
 7. `reactions`: Feed reactions.
 
 8. `comments`: Comment
+
+Photo resolution: 1 photo: 16 - 9, 2photos: 1:1
