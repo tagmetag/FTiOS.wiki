@@ -11,7 +11,7 @@ POST `/composer/photo/`
 Type: MultiPart FormData
 Request data:
 * `image_files: [<Image File>, <Image File>, <Image File>]`: Array of uploaded images, limit **10**.
-* `image_data: [{ id: <filename_with_extension_1>, caption: <caption_text1> }, { id: <filename_with_extension_2>, caption: <caption_text2> }]`
+* `image_data: [{ id: <filename_with_extension_1>, caption: <caption_text1> }, { id: <filename_with_extension_2>, caption: <caption_text2> }]`: Json type
 * `privacy`: 0, 1 or 2 - **[View Privacy API Documentation](https://github.com/feedgit/FTiOS/wiki/Privacy-JSON-Documentation)** - **required**
 * `feed.text: 'Example Text'` - **No required**
 
