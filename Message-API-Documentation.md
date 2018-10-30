@@ -12,7 +12,6 @@ Global API URL: `https://chapi.feedtrue.com`
 
 **Request fields:**
 * `limit_user`: have choices (10, 30, 50, 100)
-* `request_required`: True or False
 * `name`: String, limit 100
 * `description`: String, limit 200
 * `thumbnail`: ImageFile
