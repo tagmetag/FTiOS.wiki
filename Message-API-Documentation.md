@@ -1,16 +1,20 @@
 ## User Message config:
 
-* `THREAD`: User conversations. A conversation can **have at least two and can have more than two**.
+* `ROOM`: A room can **have at least two and can have more than two**.
 * `MESSAGE`: User messages
-* `THREADPERSON`: User who participated Thread
+* `ROOMPERSON`: User who participated Thread
 
-Global API URL: `localhost:3000/api/`
+Global API URL: `https://chapi.feedtrue.com`
 
-# Directory API
+# Create a Room
 
-Directory **is not relevant with User Followers**. In order to fetch User Directory, use:
+`POST /room/create/`
 
-`POST /my-message-threads/`
+**Request fields:**
+* `limit_user`: have choices (10, 30, 50, 100)
+* `request_required`: True or False
+* `name`: String, limit 100
+* `description`: String, limit 200
 
 # Thread API
 
