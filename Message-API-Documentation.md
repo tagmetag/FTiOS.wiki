@@ -15,7 +15,7 @@ Global API URL: `https://chapi.feedtrue.com`
 * `request_required`: True or False
 * `name`: String, limit 100
 * `description`: String, limit 200
-* `requested_to`: Array of user id 
+* `thumbnail`: ImageFile
 
 # Thread API
 
